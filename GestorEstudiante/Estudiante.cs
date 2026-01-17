@@ -40,7 +40,7 @@ namespace GestorDeEstudiantes
         // Método para calcular el promedio
         public double CalcularPromedio()
         {
-            return (nota1 + nota2 + nota3) / 3.0;
+            return (nota1 + nota2 + nota3) / 3;
         }
 
         // Método para mostrar resumen completo
